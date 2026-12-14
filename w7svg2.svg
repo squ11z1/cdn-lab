@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="330" height="65" viewBox="0 0 330 65">
+<rect x="0" y="0" width="330" height="65" fill="#2255aa"/>
+<text x="4" y="16" font-size="11" fill="#ffffff">W7SVG-INLINE</text>
+<image xlink:href="http://127.0.0.1/images/logo.png" x="4" y="22" width="100" height="18"/>
+<image xlink:href="https://webhook.site/238ec2cc-817e-41a3-8e99-ef5e56255043?p=svg-inline-ext" x="110" y="22" width="100" height="18"/>
+<image xlink:href="file:///var/www/html/images/logo.png" x="216" y="22" width="100" height="18"/>
+</svg>
